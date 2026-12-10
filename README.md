@@ -15,27 +15,27 @@ This repository is a walkthrough of the project, not the application source. The
 
 ## A quick look
 
-![Quaddl website about page](media/website-about-nov26.jpg)
+![Quaddl website about page](media/website-about-dec10.png)
 
 ### Website
 
-![Website marketplace with fictional sample listings](media/website-marketplace-nov26.jpg)
+![Website marketplace with fictional sample listings](media/website-marketplace-dec10.png)
 
 Search and filters sit just above the listing grid on the website. The mobile feed starts with search and categories so the first items are visible sooner.
 
-![Website profile preview](media/website-profile-nov26.jpg)
+![Website profile preview](media/website-profile-dec10.png)
 
-![Website listing details](media/website-product-nov26.jpg)
+![Website listing details](media/website-product-dec10.png)
 
-![Desktop Wanted board with sample requests and the Post a request button](media/website-wanted-nov26.jpg)
+![Desktop Wanted board with sample requests and the Post a request button](media/website-wanted-dec10.png)
 
-**Website screen gallery:**
+**Earlier website walkthrough (November 26, 2026):**
 
 ![Website screenshot gallery GIF](media/website-gallery-nov26.gif)
 
 ### Phone website
 
-<img src="media/phone-web-marketplace-nov26.jpg" alt="Phone website marketplace with search, filters, and bottom navigation" width="260" />
+<img src="media/phone-web-marketplace-dec10.png" alt="Phone website marketplace with search, filters, and bottom navigation" width="260" />
 
 ### Mobile app
 
@@ -49,7 +49,7 @@ The app shares the website’s fonts and campus colors, but I didn’t want it t
 
 ![Mobile screenshot gallery GIF](media/mobile-gallery-nov26.gif)
 
-*Captured November 26, 2026, using fictional accounts and listings. The mobile screenshots come from the Capacitor browser preview. Each GIF cycles through screenshots from its respective preview.*
+*Website screenshots captured December 10, 2026. The GIFs and Capacitor app screenshots are from the November 26, 2026 previews. All captures use fictional accounts and listings.*
 
 ### Demo product photos
 
