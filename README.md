@@ -29,9 +29,9 @@ Search and filters sit just above the listing grid on the website. The mobile fe
 
 ![Desktop Wanted board with sample requests and the Post a request button](media/website-wanted-dec10.png)
 
-**Earlier website walkthrough (November 26, 2026):**
+**Website walkthrough**
 
-![Website screenshot gallery GIF](media/website-gallery-nov26.gif)
+![Website screenshot gallery GIF](media/website-gallery-dec10.gif)
 
 ### Phone website
 
@@ -42,14 +42,14 @@ Search and filters sit just above the listing grid on the website. The mobile fe
 The app shares the website’s fonts and campus colors, but I didn’t want it to feel like the desktop site squeezed into a phone.
 
 <p>
-  <img src="media/mobile-marketplace-nov26.jpg" alt="Mobile marketplace preview with fictional listings" width="260" />
-  <img src="media/mobile-product-nov26.jpg" alt="Mobile listing detail with the photo viewer, title, price, and Message seller button" width="260" />
-  <img src="media/mobile-wanted-nov26.jpg" alt="Mobile Wanted board with sample requests" width="260" />
+  <img src="media/mobile-marketplace-dec10.png" alt="Mobile marketplace preview with fictional listings" width="260" />
+  <img src="media/mobile-product-dec10.png" alt="Mobile listing detail with the photo viewer, title, price, and Message seller button" width="260" />
+  <img src="media/mobile-wanted-dec10.png" alt="Mobile Wanted board with sample requests" width="260" />
 </p>
 
-![Mobile screenshot gallery GIF](media/mobile-gallery-nov26.gif)
+![Mobile screenshot gallery GIF](media/mobile-gallery-dec10.gif)
 
-*Website screenshots captured December 10, 2026. The GIFs and Capacitor app screenshots are from the November 26, 2026 previews. All captures use fictional accounts and listings.*
+*Captured December 10, 2026, using fictional accounts and listings. The mobile images come from the Capacitor browser preview. Each GIF cycles through screenshots from its respective preview.*
 
 ### Demo product photos
 
